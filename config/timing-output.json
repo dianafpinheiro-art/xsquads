@@ -1,0 +1,238 @@
+[
+  {
+    "sceneId": 1,
+    "type": "hook",
+    "duration": 185,
+    "textTimings": [
+      {
+        "text": "Quando seu filho cospe a comida…",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 65,
+        "fadeOutStart": 65,
+        "fadeOutEnd": 80,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "não é pirraça.",
+        "fadeInStart": 85,
+        "fadeInEnd": 100,
+        "visibleStart": 100,
+        "visibleEnd": 150,
+        "fadeOutStart": 150,
+        "fadeOutEnd": 165,
+        "shouldFadeOut": false
+      }
+    ]
+  },
+  {
+    "sceneId": 2,
+    "type": "content",
+    "duration": 185,
+    "textTimings": [
+      {
+        "text": "O cérebro dele processa os alimentos de um jeito diferente.",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 150,
+        "fadeOutStart": 150,
+        "fadeOutEnd": 165,
+        "shouldFadeOut": false
+      }
+    ]
+  },
+  {
+    "sceneId": 3,
+    "type": "content",
+    "duration": 185,
+    "textTimings": [
+      {
+        "text": "A textura que pra você é normal…",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 65,
+        "fadeOutStart": 65,
+        "fadeOutEnd": 80,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "pra ele é como mastigar areia.",
+        "fadeInStart": 85,
+        "fadeInEnd": 100,
+        "visibleStart": 100,
+        "visibleEnd": 150,
+        "fadeOutStart": 150,
+        "fadeOutEnd": 165,
+        "shouldFadeOut": false
+      }
+    ]
+  },
+  {
+    "sceneId": 4,
+    "type": "content",
+    "duration": 185,
+    "textTimings": [
+      {
+        "text": "O cheiro que pra você é gostoso…",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 65,
+        "fadeOutStart": 65,
+        "fadeOutEnd": 80,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "pra ele é insuportável.",
+        "fadeInStart": 85,
+        "fadeInEnd": 100,
+        "visibleStart": 100,
+        "visibleEnd": 150,
+        "fadeOutStart": 150,
+        "fadeOutEnd": 165,
+        "shouldFadeOut": false
+      }
+    ]
+  },
+  {
+    "sceneId": 5,
+    "type": "climax",
+    "duration": 185,
+    "textTimings": [
+      {
+        "text": "O cérebro dele grita:",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 36,
+        "fadeOutStart": 36,
+        "fadeOutEnd": 51,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "PERIGO.",
+        "fadeInStart": 56,
+        "fadeInEnd": 71,
+        "visibleStart": 71,
+        "visibleEnd": 92,
+        "fadeOutStart": 92,
+        "fadeOutEnd": 107,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "Mesmo que seja só uma cenoura.",
+        "fadeInStart": 112,
+        "fadeInEnd": 127,
+        "visibleStart": 127,
+        "visibleEnd": 148,
+        "fadeOutStart": 148,
+        "fadeOutEnd": 163,
+        "shouldFadeOut": false
+      }
+    ]
+  },
+  {
+    "sceneId": 6,
+    "type": "education",
+    "duration": 185,
+    "textTimings": [
+      {
+        "text": "Isso se chama",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 65,
+        "fadeOutStart": 65,
+        "fadeOutEnd": 80,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "hipersensibilidade sensorial.",
+        "fadeInStart": 85,
+        "fadeInEnd": 100,
+        "visibleStart": 100,
+        "visibleEnd": 150,
+        "fadeOutStart": 150,
+        "fadeOutEnd": 165,
+        "shouldFadeOut": false
+      }
+    ]
+  },
+  {
+    "sceneId": 7,
+    "type": "empathy",
+    "duration": 200,
+    "textTimings": [
+      {
+        "text": "Não é falta de educação.",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 41,
+        "fadeOutStart": 41,
+        "fadeOutEnd": 56,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "Não é culpa sua.",
+        "fadeInStart": 61,
+        "fadeInEnd": 76,
+        "visibleStart": 76,
+        "visibleEnd": 102,
+        "fadeOutStart": 102,
+        "fadeOutEnd": 117,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "É neurologia.",
+        "fadeInStart": 122,
+        "fadeInEnd": 137,
+        "visibleStart": 137,
+        "visibleEnd": 163,
+        "fadeOutStart": 163,
+        "fadeOutEnd": 178,
+        "shouldFadeOut": false
+      }
+    ]
+  },
+  {
+    "sceneId": 8,
+    "type": "cta",
+    "duration": 190,
+    "textTimings": [
+      {
+        "text": "Entender é o primeiro passo pra ajudar.",
+        "fadeInStart": 0,
+        "fadeInEnd": 15,
+        "visibleStart": 15,
+        "visibleEnd": 38,
+        "fadeOutStart": 38,
+        "fadeOutEnd": 53,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "Seletividade Com Amor",
+        "fadeInStart": 58,
+        "fadeInEnd": 73,
+        "visibleStart": 73,
+        "visibleEnd": 96,
+        "fadeOutStart": 96,
+        "fadeOutEnd": 111,
+        "shouldFadeOut": true
+      },
+      {
+        "text": "Siga e salve esse vídeo ❤️",
+        "fadeInStart": 116,
+        "fadeInEnd": 131,
+        "visibleStart": 131,
+        "visibleEnd": 154,
+        "fadeOutStart": 154,
+        "fadeOutEnd": 169,
+        "shouldFadeOut": false
+      }
+    ]
+  }
+]
