@@ -1,0 +1,93 @@
+{
+  "project": "Seletividade Com Amor",
+  "video": {
+    "id": "seletividade-alimentar-cerebro",
+    "title": "O que acontece no cérebro de uma criança com seletividade alimentar",
+    "format": "vertical",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 50,
+    "durationFrames": 1500,
+    "codec": "h264",
+    "platforms": ["instagram-reels", "tiktok", "youtube-shorts"]
+  },
+  "palette": {
+    "sage": "#8BA888",
+    "peach": "#E8B4A2",
+    "darkGreen": "#2D3B2D",
+    "lightPeach": "#FDF0EB",
+    "white": "#FFFFFF"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "type": "hook",
+      "startFrame": 0,
+      "duration": 185,
+      "text": ["Quando seu filho cospe a comida…", "não é pirraça."],
+      "visualElements": ["emoji", "neural-network", "particles"]
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "startFrame": 185,
+      "duration": 185,
+      "text": ["O cérebro dele processa os alimentos de um jeito diferente."],
+      "visualElements": ["brain-icon", "neural-network", "particles"]
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "startFrame": 370,
+      "duration": 185,
+      "text": ["A textura que pra você é normal…", "pra ele é como mastigar areia."],
+      "visualElements": ["texture-icon", "sand-particles"]
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "startFrame": 555,
+      "duration": 185,
+      "text": ["O cheiro que pra você é gostoso…", "pra ele é insuportável."],
+      "visualElements": ["smell-icon", "particles"]
+    },
+    {
+      "id": 5,
+      "type": "climax",
+      "startFrame": 740,
+      "duration": 185,
+      "text": ["O cérebro dele grita:", "PERIGO.", "Mesmo que seja só uma cenoura."],
+      "visualElements": ["brain-alert", "danger-flash", "alert-icon"]
+    },
+    {
+      "id": 6,
+      "type": "education",
+      "startFrame": 925,
+      "duration": 185,
+      "text": ["Isso se chama", "hipersensibilidade sensorial."],
+      "visualElements": ["neural-network", "brain-icon", "particles"]
+    },
+    {
+      "id": 7,
+      "type": "empathy",
+      "startFrame": 1110,
+      "duration": 200,
+      "text": ["Não é falta de educação.", "Não é culpa sua.", "É neurologia."],
+      "visualElements": ["particles"]
+    },
+    {
+      "id": 8,
+      "type": "cta",
+      "startFrame": 1310,
+      "duration": 190,
+      "text": ["Entender é o primeiro passo pra ajudar.", "Seletividade Com Amor", "Siga e salve esse vídeo ❤️"],
+      "visualElements": ["neural-network", "heart-icon", "particles", "brand"]
+    }
+  ],
+  "remotionProject": {
+    "path": "../remotion-videos",
+    "compositionId": "SeletividadeAlimentar",
+    "outputPath": "out/video.mp4"
+  }
+}

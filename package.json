@@ -1,0 +1,12 @@
+{
+  "name": "xsquads-video-agents",
+  "version": "1.0.0",
+  "description": "Agentes xsquads para criação de vídeos verticais - Seletividade Com Amor",
+  "scripts": {
+    "render": "node scripts/render-video.js",
+    "preview": "node scripts/preview.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}
